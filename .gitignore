@@ -1,0 +1,35 @@
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Go
+# ビルド成果物 (バイナリ)
+/fit3d
+/fit3d.exe
+# テスト結果やカバレッジなど
+*.out
+*.test
+*.prof
+# Go ワークスペース設定
+go.work
+go.work.sum
+
+# Node / Frontend
+node_modules/
+/frontend/node_modules/
+# Vite ビルド成果物 (Go サーバーに埋め込まれる)
+/internal/server/dist/
+
+# Logs
+logs/
+*.log
+
+# Data
+# 個人のアクティビティデータ（個人情報を含むため除外）
+*.fit
